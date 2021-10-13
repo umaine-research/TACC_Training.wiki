@@ -1,6 +1,3 @@
-Folder/File Permissions
-===============
-
 Files within your main directories (```$HOME```, ```$WORK2```, ```$SCRATCH```) should be private and not viewable to others unless modified by you, the user. There are three different permission actions that can be set with a file and three different types of users: 
 
 
