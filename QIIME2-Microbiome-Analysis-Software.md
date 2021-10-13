@@ -1,5 +1,4 @@
-QIIME2 Microbiome Analysis Software
-===============
+
 ![](https://i.imgur.com/Gm9nnUy.png)
 
 ---
