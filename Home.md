@@ -1,4 +1,4 @@
-
+![TACC](https://www.tdl.org/wp-content/uploads/2010/02/TACC_logo.png)
 Account Setup
 ============
 
