@@ -12,7 +12,7 @@ In order to use TACC systems, you must register for an account and have a cellph
 
 2. Once you have done that, go back to the portal and login again to set up MFA. (It might take 24 hours for our system to accept the new account. If it doesn’t work the first time, don’t panic!)
 
-3. Email Kevin Wentworth at [kevin.wentworth@umaine.edu](mailto:kevin.wentworth@umaine.edu) with your account information and he will attach your account to the correct project allocation.
+3. Email ARCSIM at [um.arcsim@umaine.edu](mailto:um.arcsim@umaine.edu) with your account information and he will attach your account to the correct project allocation.
 
 If you need assistance with HPC account setup, storage allocations, or login access please fill out the Advanced Research Computing [services request form](https://umaine.edu/arcsim/arc-services-request/).
 
