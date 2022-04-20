@@ -77,6 +77,14 @@ In order to run your QIIME2 Conda environment while in the interactive node (`id
 ### d. Test Qiime2 activation
 `qiime --help`
 
+### OPTIONAL: Add software/plugins to environment
+>NOTE: Environment must be activated before installing additional software 
+
+- MultiQC v.1.12: `conda install -c bioconda -c conda-forge multiqc`
+
+- Qiime2 RESCRIPt: `conda install -c conda-forge -c bioconda -c qiime2 -c defaults xmltodict`
+
+
 ### e. Deactivate environment
  - To deactivate an active Conda environment, and return to the base environment, or activate a different Conda environmnent, run the following command: <br>
 `conda deactivate`
