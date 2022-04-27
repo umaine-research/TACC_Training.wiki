@@ -82,7 +82,9 @@ In order to run your QIIME2 Conda environment while in the interactive node (`id
 
 - MultiQC v.1.12: `conda install -c bioconda -c conda-forge multiqc`
 
-- Qiime2 RESCRIPt: `conda install -c conda-forge -c bioconda -c qiime2 -c defaults xmltodict`
+- Qiime2 RESCRIPt: 
+`conda install -c conda-forge -c bioconda -c qiime2 -c defaults xmltodict`
+<br> `pip install git+https://github.com/bokulich-lab/RESCRIPt.git`
 
 
 ### e. Deactivate environment
